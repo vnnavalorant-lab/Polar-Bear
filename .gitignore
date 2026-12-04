@@ -7,3 +7,5 @@ run/
 .project
 .settings/
 eclipse/
+__pycache__/
+*.pyc
