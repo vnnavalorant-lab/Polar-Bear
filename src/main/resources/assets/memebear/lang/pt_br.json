@@ -1,4 +1,6 @@
 {
   "entity.memebear.meme_polar_bear": "Urso Polar Meme",
-  "item.memebear.meme_polar_bear_spawn_egg": "Ovo de Geração de Urso Polar Meme"
+  "item.memebear.meme_polar_bear_spawn_egg": "Ovo de Geração de Urso Polar Meme",
+  "entity.memebear.meme_polar_bear_baby": "Filhote de Urso Polar Meme",
+  "item.memebear.meme_polar_bear_baby_spawn_egg": "Ovo de Geração de Filhote de Urso Polar Meme"
 }

@@ -13,5 +13,7 @@ public final class ClientEvents {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(MemeBearMod.MEME_BEAR.get(), MemeBearRenderer::new);
+        event.registerEntityRenderer(MemeBearMod.MEME_BEAR_BABY.get(),
+                ctx -> new MemeBearRenderer(ctx, "meme_polar_bear_baby", 0.6F));
     }
 }

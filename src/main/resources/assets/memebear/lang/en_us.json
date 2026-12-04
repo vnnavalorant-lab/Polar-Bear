@@ -1,4 +1,6 @@
 {
   "entity.memebear.meme_polar_bear": "Meme Polar Bear",
-  "item.memebear.meme_polar_bear_spawn_egg": "Meme Polar Bear Spawn Egg"
+  "item.memebear.meme_polar_bear_spawn_egg": "Meme Polar Bear Spawn Egg",
+  "entity.memebear.meme_polar_bear_baby": "Baby Meme Polar Bear",
+  "item.memebear.meme_polar_bear_baby_spawn_egg": "Baby Meme Polar Bear Spawn Egg"
 }
